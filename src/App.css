@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #1a1a1a; }
+
+.app { display: flex; height: 100vh; }
+.left { flex: 1; display: flex; flex-direction: column; padding: 16px; gap: 12px; min-width: 0; }
+.right { width: 340px; border-left: 1px solid #e2e2e2; padding: 20px; overflow-y: auto; background: #fafafa; }
+
+h1 { font-size: 18px; margin: 0; }
+.upload { display: inline-block; align-self: flex-start; padding: 8px 16px; background: #1a1a1a; color: #fff;
+  border-radius: 6px; cursor: pointer; font-size: 14px; }
+.upload input { display: none; }
+.viewer { flex: 1; border: 1px solid #e2e2e2; border-radius: 6px; background: #f7f7f7; min-height: 0; }
+
+.hint, .err { color: #888; font-size: 14px; }
+.err { color: #c0392b; }
+
+.models { display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px; }
+.model { border-left: 3px solid #1a1a1a; padding-left: 10px; }
+.mname { font-weight: 700; font-size: 13px; letter-spacing: .5px; }
+.mqty { font-size: 22px; font-weight: 700; }
+.mdim { font-size: 14px; }
+.msub { font-size: 12px; color: #666; }
+
+.formula { font-size: 13px; color: #444; background: #f0f0f0; padding: 12px; border-radius: 6px; margin-bottom: 20px; }
+.formula .ftitle { font-weight: 700; margin-bottom: 4px; }
+
+.breakdown { display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+.brow { font-size: 13px; }
+.brow b { display: block; }
+.brow span { display: block; color: #555; }
+
+.total { font-size: 14px; text-align: right; }
+.total .line { border-top: 1px solid #1a1a1a; margin: 6px 0; }
+.total .grand { font-size: 22px; font-weight: 700; }
